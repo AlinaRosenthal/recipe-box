@@ -11,3 +11,6 @@ Thumbs.db
 *.log
 *.bak
 *.zip
+test-results/
+playwright-report/
+.gigacode/
