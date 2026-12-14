@@ -30,7 +30,7 @@ createRoot(container).render(
   <StrictMode>
     <MantineProvider theme={recipeTheme} cssVariablesResolver={recipeCssVariablesResolver}>
       <ErrorBoundary>
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <App />
         </BrowserRouter>
       </ErrorBoundary>
